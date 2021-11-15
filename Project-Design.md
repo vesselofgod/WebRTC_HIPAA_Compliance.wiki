@@ -6,6 +6,11 @@
 :---: |
 ![회원가입](https://user-images.githubusercontent.com/18081105/141676373-a7c02d3f-bcea-4fc4-ae53-461b796f3b2a.png)
 
+화상상담 입장시 암호화 | 암호화 원리
+:---: | :---: 
+![KakaoTalk_20211106_012219063_03](https://user-images.githubusercontent.com/18081105/141790970-ec4add40-fbe7-4f84-9081-f0938023543a.png) | ![KakaoTalk_20211106_012219063_04](https://user-images.githubusercontent.com/18081105/141790972-c7647e60-592e-4d7c-b6ad-183d172a788e.png)
+
+
 화상상담 | 
 :---: |
 ![화상상담](https://user-images.githubusercontent.com/18081105/141676484-6913fbf8-969c-4486-8f7b-db3e76fd6218.png)
@@ -39,7 +44,11 @@
 :---: |
 ![교육영상 등록](https://user-images.githubusercontent.com/18081105/141676607-b095d716-0e44-42dc-b8fb-fc5ea6cc3491.png)
 
-마이페이지 -오늘의 미션| 
+마이페이지 -캘린더| 
+:---: |
+![캘린더](https://user-images.githubusercontent.com/18081105/141791166-4a1c6a87-42fa-4d5f-90a8-718c1fa178a8.png)
+
+마이페이지 -캘린더-오늘의 미션| 
 :---: |
 ![미션](https://user-images.githubusercontent.com/18081105/141676595-aada9998-9538-4bfe-90b6-cb41b359f833.png)
 
