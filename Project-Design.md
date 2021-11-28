@@ -1,34 +1,37 @@
+메인페이지| 
+:---: |
+![메인페이지](https://user-images.githubusercontent.com/18081105/143768136-48496d39-0a83-4718-86ab-44f99484285c.png)
+
 로그인 | 
 :---: |
-![로그인](https://user-images.githubusercontent.com/18081105/141676369-908ac954-e5ee-44d3-8416-2194c0630188.png)
+![로그인](https://user-images.githubusercontent.com/18081105/143768175-2e5b71d5-6872-4333-837e-d4aec7292894.png)
 
 회원가입 | 
 :---: |
-![회원가입](https://user-images.githubusercontent.com/18081105/141676373-a7c02d3f-bcea-4fc4-ae53-461b796f3b2a.png)
+![회원가입](https://user-images.githubusercontent.com/18081105/143768178-2646420f-ccf0-45a8-9afd-db91078657f4.png)
 
 화상상담 입장시 암호화 | 암호화 원리
 :---: | :---: 
 ![KakaoTalk_20211106_012219063_03](https://user-images.githubusercontent.com/18081105/141790970-ec4add40-fbe7-4f84-9081-f0938023543a.png) | ![KakaoTalk_20211106_012219063_04](https://user-images.githubusercontent.com/18081105/141790972-c7647e60-592e-4d7c-b6ad-183d172a788e.png)
 
-
 화상상담 | 
 :---: |
 ![화상상담](https://user-images.githubusercontent.com/18081105/141676484-6913fbf8-969c-4486-8f7b-db3e76fd6218.png)
 
-마이페이지 - 의료데이터, 상담내역| 
+마이페이지| 
 :---: |
-![의료 데이터, 상담내역](https://user-images.githubusercontent.com/18081105/141676492-4dd91db4-18df-4df1-beb5-b89e07536d29.png)
+![마이페이지](https://user-images.githubusercontent.com/18081105/143768129-4eebca44-b02e-4fcd-b103-42a3a8ef2ee2.png)
 
 마이페이지 - 상담내역 작성| 
 :---: |
 ![글 작성, 수정](https://user-images.githubusercontent.com/18081105/141676561-e5a5a4fc-aa21-47f7-a8c4-5dbbabd9f72c.png)
 
 
-마이페이지 - 퀴즈| 
+퀴즈| 
 :---: |
-![퀴즈](https://user-images.githubusercontent.com/18081105/141676528-2ea76fab-57e3-42ea-8813-8667f71433f6.png)
+![퀴즈](https://user-images.githubusercontent.com/18081105/143768144-b5a94dd3-b8ea-4e22-8411-710a7cc0a5ba.png)
 
-마이페이지 - 퀴즈결과| 
+퀴즈결과| 
 :---: |
 ![퀴즈 결과](https://user-images.githubusercontent.com/18081105/141676538-510a7897-67b5-454a-bd57-7fb68d6743c7.png)
 
@@ -52,3 +55,14 @@
 :---: |
 ![미션](https://user-images.githubusercontent.com/18081105/141676595-aada9998-9538-4bfe-90b6-cb41b359f833.png)
 
+환자 관리| 
+:---: |
+![환자 관리](https://user-images.githubusercontent.com/18081105/143768150-d389eca8-9f26-4411-a9f2-b2b14556ab74.png)
+
+환자 미션 관리| 
+:---: |
+![미션 내력](https://user-images.githubusercontent.com/18081105/143768158-900bb1c6-9357-4563-b7e6-0afe7d258649.png)
+
+미션 등록| 
+:---: |
+![미션 등록](https://user-images.githubusercontent.com/18081105/143768161-a1c172b8-ed50-4043-99c9-7bd5c0606e0b.png)
